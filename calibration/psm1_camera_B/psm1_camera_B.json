@@ -1,0 +1,238 @@
+{
+  "schema": "dvrk-shaft-hand-eye-v1",
+  "selection_status": "selected_by_user",
+  "validation_status": "cross_validated_marker_alignment_tool_tip_accuracy_unverified",
+  "arm": "PSM1",
+  "camera": "B",
+  "camera_device": "/dev/v4l/by-path/pci-0000:80:14.0-usb-0:1:1.0-video-index0",
+  "image_shape": [
+    720,
+    1280,
+    3
+  ],
+  "camera_intrinsics_file": "psm1_camera_B_intrinsics.yaml",
+  "units": "metres",
+  "convention": "cam_T_basePSM maps PSM base coordinates from get_bPSM_T_j4 into OpenCV camera B coordinates: x right, y down, z forward. basePSM_T_cam is its inverse. j4_T_marker is a shaft-frame transform, not tool-tip_T_marker.",
+  "base_frame_definition": "Modified-DH base used by scripts/calib_hand_eye.py:get_bPSM_T_j4; equivalence to ROS measured_cp frame must be checked before applying to measured_cp.",
+  "cam_T_basePSM": [
+    [
+      -0.9247216459525068,
+      -0.3760340209876932,
+      -0.059061769078765716,
+      0.06557122803944888
+    ],
+    [
+      -0.3310068323666486,
+      0.8710095876059774,
+      -0.3630107095184146,
+      0.07524323759816619
+    ],
+    [
+      0.1879477438903799,
+      -0.3161340117075227,
+      -0.9299112496406436,
+      -0.09499143573311015
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "basePSM_T_cam": [
+    [
+      -0.9247216459525069,
+      -0.33100683236664835,
+      0.18794774389038013,
+      0.10339458568909253
+    ],
+    [
+      -0.37603402098769345,
+      0.8710095876059775,
+      -0.3161340117075231,
+      -0.07091059246590783
+    ],
+    [
+      -0.05906176907876558,
+      -0.3630107095184143,
+      -0.9299112496406441,
+      -0.05714675091208546
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "j4_T_marker": [
+    [
+      0.001681236001650656,
+      -0.9668618894600245,
+      -0.2552944577449686,
+      -6.98362248263331e-05
+    ],
+    [
+      0.0031586513662885643,
+      -0.25528841051757717,
+      0.9668597883752099,
+      5.1891930895137106e-05
+    ],
+    [
+      -0.9999935981630349,
+      -0.0024319056725271536,
+      0.0026247795615888456,
+      -0.00346783821512045
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "translation_rms_mm": 0.5125569889026153,
+  "rotation_rms_deg": 1.1119268103754159,
+  "validation": {
+    "leave_one_pose_out_errors_mm_deg": [
+      [
+        0.7377813958836916,
+        2.0264057734295986
+      ],
+      [
+        0.403270513539096,
+        0.6721137006859437
+      ],
+      [
+        0.5952384725269007,
+        0.6448773891963525
+      ],
+      [
+        0.2253327980276504,
+        1.610551518146277
+      ],
+      [
+        0.39760300196119897,
+        2.2888645595700807
+      ],
+      [
+        0.2872895523128938,
+        0.6260642227585391
+      ],
+      [
+        0.6642951950664607,
+        1.1213625316920746
+      ],
+      [
+        0.6279714478965643,
+        1.0568349927227334
+      ],
+      [
+        0.2230636753458862,
+        0.630463781646829
+      ],
+      [
+        0.09962791113537538,
+        0.7624670851802621
+      ],
+      [
+        0.1446510533750582,
+        1.6948794338925461
+      ],
+      [
+        0.3269606590815555,
+        1.173605794741794
+      ],
+      [
+        0.7031753086597602,
+        1.7865586191486014
+      ],
+      [
+        0.6258575632238293,
+        0.8667927895905523
+      ],
+      [
+        0.5079692646667752,
+        0.6972308024897783
+      ],
+      [
+        0.7997596057929616,
+        0.33477186435862005
+      ],
+      [
+        0.8835431431934991,
+        0.9494289328641097
+      ],
+      [
+        0.8095795673349998,
+        1.3089298460012
+      ],
+      [
+        0.6736013321907373,
+        1.0407510868293655
+      ],
+      [
+        0.1170077971222187,
+        0.21825560184036902
+      ],
+      [
+        0.4370980791990846,
+        0.9154545025612554
+      ],
+      [
+        0.34564988643420663,
+        0.3428274917531777
+      ]
+    ],
+    "leave_one_pose_out_rms_mm_deg": [
+      0.5382475490188388,
+      1.1686091630490005
+    ],
+    "max_camera_transform_jackknife_mm_deg": [
+      0.5824748720098116,
+      0.6460772696173712
+    ],
+    "same_old_poses_leave_one_out_rms_mm_deg": [
+      0.469881959180095,
+      1.3585515739998797
+    ]
+  },
+  "cross_session_validation_summary": {
+    "old_model_on_new_held_poses_mm_deg": {
+      "rms_mm_deg": [
+        0.6175770166673885,
+        0.7892973219505897
+      ],
+      "max_mm_deg": [
+        0.8991614474336883,
+        1.2502370825394156
+      ]
+    },
+    "new_model_on_old_poses_mm_deg": {
+      "rms_mm_deg": [
+        0.5011684570247698,
+        1.305100799748413
+      ],
+      "max_mm_deg": [
+        0.7656648550947237,
+        2.2068701226732275
+      ]
+    }
+  },
+  "pose_count": 22,
+  "source_report": "dvrk_calib_hand_eye/cartucho_dvrk_calib_hand_eye/data/psm1_video_20261218_175216_948222/combined_calibration/report.json",
+  "source_report_sha256": "53539dfde0f517fa359a1f203c3f9fddd2964579c77ede1017c4e0187b2e1461",
+  "source_sessions": [
+    "psm1_video_20261218_163350_120561",
+    "psm1_video_20261218_175216_948222"
+  ],
+  "scope": [
+    "PSM1 and camera B only, at the calibrated optical configuration.",
+    "Valid while camera and PSM setup remain fixed.",
+    "Suitable as an initial calibration for offline projection/alignment in the sampled workspace.",
+    "Marker residuals are not a measured tool-tip positioning error.",
+    "Independent tool-tip validation is required for precision positioning."
+  ],
+  "camera_intrinsics_sha256": "57b2cbdcf365636275c11516801821e7bf03206a7bbecdbc789e7bdce3267a2f"
+}

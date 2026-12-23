@@ -1,0 +1,7 @@
+numpy
+opencv-python
+PyYAML
+matplotlib
+parse
+scikit-spatial
+scipy

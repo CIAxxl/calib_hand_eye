@@ -1,0 +1,30 @@
+rostopic:
+    # No ROS Image topic is present. The ROS 2 adapter must use ros2.camera_device.
+    sub_cam: null
+    sub_psm: "/PSM1/measured_js"
+    pub_psm: "/PSM1/move_jp"
+ros2:
+    # This path selected camera B on the calibration machine. Verify it after
+    # every restart/reconnection; USB device-to-eye mapping can change.
+    camera_device: "/dev/v4l/by-path/pci-0000:80:14.0-usb-0:1:1.0-video-index0"
+    camera_width: 1280
+    camera_height: 720
+    camera_fps: 60
+    camera_fourcc: "MJPG"
+    measured_js: "/PSM1/measured_js"
+    move_jp: "/PSM1/move_jp"
+# Green marker segmentation (HSV):
+h_min: 30 # h_min and h_max should be around the green color, usually around 60 but it depends on the camera.
+h_max: 70
+s_min: 15
+v_min: 100 # Reject dark background; 50 selected background instead of the marker in December sessions.
+
+# Do NOT change the following
+img_dir_path: '../data/cam_interpolated'
+img_format: '.png'
+min_detected_sqnc: 4
+min_cntr_area_prcntg: 0.03
+max_angle_diff_group: 1.5
+max_angle_diff_label: 35.0
+cyl_diameter_mm: 8.35
+printing_paper_thickness_mm: 0.08

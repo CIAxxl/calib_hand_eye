@@ -1,0 +1,34 @@
+%YAML:1.0
+---
+camera_name: A
+image_width: 1280
+image_height: 720
+distortion_model: plumb_bob
+distortion_order: k1 k2 p1 p2 k3
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 758.8686987407699, 0., 626.65724974063301, 0.,
+       758.44365492012139, 364.25947607513973, 0., 0., 1. ]
+distortion_coefficients: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ 0.057251875428749439, -0.12386277040935781,
+       0.002756257820687081, -0.0073664487910205809, 0.15572884808537313 ]
+rectification_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 0.99925364500482383, -0.016237204628932744,
+       -0.035050051789003688, 0.015551094866159821, 0.99968380672260193,
+       -0.019759808325777541, 0.035359813249469692, 0.019199993813695266,
+       0.99919019402940346 ]
+projection_matrix: !!opencv-matrix
+   rows: 3
+   cols: 4
+   dt: d
+   data: [ 897.99703838465484, 0., 703.01509475708008, 0., 0.,
+       897.99703838465484, 385.48752212524414, 0., 0., 0., 1., 0. ]
+reprojection_rms_px: 0.38077170032095548
